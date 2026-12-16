@@ -270,6 +270,22 @@ export default async function CatalogHousePage({
                 </tbody>
               </table>
             </Reveal>
+            <Reveal className="mt-12 lg:mt-16">
+              <h3 className="mb-8 font-heading text-3xl font-normal tracking-[-0.04em] text-ink-2 sm:text-4xl">Как выглядит отделка</h3>
+              <div className="grid gap-8 md:grid-cols-3">
+                {[
+                  { title: "Теплый контур", image: "finish-warm.webp" },
+                  { title: "White Box", image: "finish-white.webp" },
+                  { title: "Чистовая отделка", image: "finish-complete.webp", detail: "Обсуждается по запросу" },
+                ].map((finish) => (
+                  <div key={finish.title}>
+                    <ImageLightbox src={assetPath(`/catalog/${finish.image}`)} alt={finish.title} />
+                    <h4 className="mt-5 text-2xl font-medium text-ink-2">{finish.title}</h4>
+                    {finish.detail && <p className="mt-2 text-base text-muted-2">{finish.detail}</p>}
+                  </div>
+                ))}
+              </div>
+            </Reveal>
           </div>
         </section>
 
