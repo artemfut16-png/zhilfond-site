@@ -9,7 +9,8 @@ import { Contacts } from "@/components/sections/contacts";
 import { Reveal } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Каталог домов — СК Жилищный Фонд",
+  alternates: { canonical: "/catalog/" },
+  title: "Проекты и готовые дома в Саратове и Энгельсе — Жилищный Фонд",
   description:
     "Готовые проекты домов, дома и участки в продаже в Саратовской области: площадь, стоимость под ключ в комплектации «Теплый контур» и «White Box», расчет ипотеки",
 };

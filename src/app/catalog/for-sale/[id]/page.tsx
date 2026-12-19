@@ -53,7 +53,8 @@ export async function generateMetadata({
   const house = getHouse(id);
   if (!house) return {};
   return {
-    title: `${house.title} — дом в продаже — СК Жилищный Фонд`,
+    alternates: { canonical: `/catalog/for-sale/${house.id}/` },
+    title: `Купить ${house.title.toLowerCase()} на участке ${areaFormatter.format(house.plotArea)} сот — Жилищный Фонд`,
     description: `${house.title} на участке ${areaFormatter.format(house.plotArea)} сот, ${priceFormatter.format(house.price)} ₽. ${house.address}`,
   };
 }

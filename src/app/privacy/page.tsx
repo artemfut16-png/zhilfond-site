@@ -4,6 +4,7 @@ import { SiteFooter } from "@/components/site-footer";
 import { site } from "@/lib/site-data";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy/" },
   title: `Политика конфиденциальности — ${site.name}`,
   description:
     "Политика обработки персональных данных СК Жилищный Фонд в соответствии с Федеральным законом №152-ФЗ «О персональных данных»",

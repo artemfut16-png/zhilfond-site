@@ -63,8 +63,9 @@ export async function generateMetadata({
   const house = getCatalogHouse(slug);
   if (!house) return {};
   return {
-    title: `${house.title} — СК Жилищный Фонд`,
-    description: `Дом ${house.title}, ${areaFormatter.format(house.area)} м². Теплый контур от ${priceFormatter.format(house.warmContourPrice)} ₽, White Box от ${priceFormatter.format(house.whiteBoxPrice)} ₽.`,
+    alternates: { canonical: `/catalog/${house.id}/` },
+    title: `Проект дома ${house.title} — строительство в Саратове | Жилищный Фонд`,
+    description: `Дом ${house.title}, ${areaFormatter.format(house.area)} м². Теплый контур от ${priceFormatter.format(house.warmContourPrice)} ₽, White Box от ${priceFormatter.format(house.whiteBoxPrice)} ₽. Строительство в Саратове и Энгельсе.`,
   };
 }
 

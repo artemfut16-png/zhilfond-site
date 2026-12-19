@@ -30,7 +30,8 @@ export async function generateMetadata({
   const plot = getPlot(id);
   if (!plot) return {};
   return {
-    title: `${plot.title} ${areaFormatter.format(plot.area)} сот — участок в продаже — СК Жилищный Фонд`,
+    alternates: { canonical: `/catalog/plots/${plot.id}/` },
+    title: `${plot.title} ${areaFormatter.format(plot.area)} сот — ${plot.location} | Жилищный Фонд`,
     description: `${plot.title} ${areaFormatter.format(plot.area)} сот, ${plot.fullAddress}, ${priceFormatter.format(plot.price)} ₽`,
   };
 }
